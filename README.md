@@ -1,4 +1,4 @@
-# Joule-s-experiment 
+# Joule's experiment 
 🎯 Aim
 To determine the mechanical equivalent of heat using Joule’s Experiment.
 
